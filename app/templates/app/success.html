@@ -1,0 +1,39 @@
+<!-- success.html -->
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Resume Submitted</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(to right, #a8edea, #fed6e3);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+        .message-box {
+            background-color: #ffffff;
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+        .message-box h2 {
+            color: #28a745;
+        }
+        .message-box a {
+            margin-top: 20px;
+            display: inline-block;
+            color: #007bff;
+            text-decoration: none;
+        }
+    </style>
+</head>
+<body>
+    <div class="message-box">
+        <h2>✅ Thank you {{ name }}!</h2>
+        <p>Your resume was submitted successfully. Please check your email.</p>
+    </div>
+</body>
+</html>
